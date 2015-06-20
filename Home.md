@@ -1,4 +1,3 @@
-# Territory
 Welcome to the Territory wiki!
 
 ## Roadmap
